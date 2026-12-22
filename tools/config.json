@@ -1,0 +1,33 @@
+{
+ "n": 3802,
+ "name": "Screen Reader Dojo",
+ "function": "hands-on screen reading trainer with progressive exercises and immediate feedback",
+ "palette": "#38bdf8",
+ "layout": "split",
+ "port": 38020,
+ "defaults": [
+  5.0,
+  25.0,
+  8.0,
+  70.0
+ ],
+ "result": [
+  125.0,
+  40.0,
+  28.0,
+  20.0
+ ],
+ "inputs": [
+  "Practice sessions per week",
+  "Minutes per session",
+  "Exercises per session",
+  "Success rate so far (%)"
+ ],
+ "outputs": [
+  "Practice minutes per week",
+  "Exercises per week",
+  "Successful exercises per week",
+  "Sessions in 4 weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"14\" y=\"26\" width=\"92\" height=\"68\" rx=\"6\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"8\"/><path d=\"M14 44 H106 M14 76 H106 M34 26 V94 M86 26 V94\" stroke=\"#38bdf8\" stroke-width=\"5\"/></svg>"
+}
