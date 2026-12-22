@@ -1,0 +1,10 @@
+name: ara3802
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Screen Reader Dojo — hands-on screen reading trainer with progressive exercises and immediate feedback (ARA 3802, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3802:
+    main: src/main.cr
